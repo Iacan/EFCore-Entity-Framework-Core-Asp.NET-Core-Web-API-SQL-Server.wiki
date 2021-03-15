@@ -9,20 +9,20 @@
 
 # Referencias Importantes
 
-<ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.App" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.4" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Analyzers" Version="5.0.4" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.4">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="5.0.4" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="5.0.4" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="5.0.4">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-  </ItemGroup>
+<br><ItemGroup>
+<br><PackageReference Include="Microsoft.AspNetCore.App" />
+<br><PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.4" />
+<br><PackageReference Include="Microsoft.EntityFrameworkCore.Analyzers" Version="5.0.4" />
+<br><PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.4">
+<br><PrivateAssets>all</PrivateAssets>
+<br><IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+<br></PackageReference>
+<br><PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="5.0.4" />
+<br><PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="5.0.4" />
+<br><PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="5.0.4">
+<br><PrivateAssets>all</PrivateAssets>
+<br><IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+<br></PackageReference>
+<br></ItemGroup>
 
 
