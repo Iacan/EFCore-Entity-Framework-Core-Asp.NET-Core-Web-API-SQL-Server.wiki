@@ -9,20 +9,9 @@
 
 # Referencias Importantes
 
-<br><ItemGroup>
-<br><PackageReference Include="Microsoft.AspNetCore.App" />
-<br><PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.4" />
-<br><PackageReference Include="Microsoft.EntityFrameworkCore.Analyzers" Version="5.0.4" />
-<br><PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.4">
-<br><PrivateAssets>all</PrivateAssets>
-<br><IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-<br></PackageReference>
-<br><PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="5.0.4" />
-<br><PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="5.0.4" />
-<br><PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="5.0.4">
-<br><PrivateAssets>all</PrivateAssets>
-<br><IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-<br></PackageReference>
-<br></ItemGroup>
-
-
+<br>Microsoft.AspNetCore.App
+<br>Microsoft.EntityFrameworkCore
+<br>Microsoft.EntityFrameworkCore.Analyzers
+<br>Microsoft.EntityFrameworkCore.Relational
+<br>Microsoft.EntityFrameworkCore.SqlServer
+<br>Microsoft.EntityFrameworkCore.Tools
