@@ -6,3 +6,5 @@
 <br>script-migration       - gera o script de banco de dados para criar o banco de dados
 <br>drop-databese          - deleta o banco de dados
 <br>scaffold-dbContext     - criar o projeto baseado em um banco de dados. 
+
+
