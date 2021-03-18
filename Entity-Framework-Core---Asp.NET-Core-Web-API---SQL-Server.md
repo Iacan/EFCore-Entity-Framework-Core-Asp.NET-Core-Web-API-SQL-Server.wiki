@@ -1,6 +1,4 @@
-# Entity Framework Core + Asp.NET Core Web API + SQL Server
-
-Projeto simples para implementar Modelos de Dados para interagir e construir Bancos de Dados com EF Core.
+Um Projeto simples para implementar Modelos de Dados para interagir e construir Bancos de Dados com EF Core.
 
 Alguns comandos migration
 
