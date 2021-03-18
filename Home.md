@@ -4,7 +4,7 @@ Projeto simples para implementar Modelos de Dados para interagir e construir Ban
 
 Alguns comandos migration
 
-<br>add-migration Inicial  - comando para criar um migration 
+add-migration Inicial  - comando para criar um migration 
 <br>remove-migration       - comando para remover o migration gerado 
 <br>update-database        - gera o banco de dados
 <br>script-migration       - gera o script de banco de dados para criar o banco de dados
