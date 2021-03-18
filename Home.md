@@ -1,4 +1,8 @@
-# Principais comandos do migration
+# Entity Framework Core + Asp.NET Core Web API + SQL Server
+
+Projeto simples para implementar Modelos de Dados para interagir e construir Bancos de Dados com EF Core.
+
+Alguns comandos migration
 
 <br>add-migration Inicial  - comando para criar um migration 
 <br>remove-migration       - comando para remover o migration gerado 
